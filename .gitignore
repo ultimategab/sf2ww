@@ -1,0 +1,12 @@
+# Local VS Code settings and file history
+/.vscode/settings.json
+/.history/
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs and project ZIP archive
+*.log
+/sf2ww.zip
